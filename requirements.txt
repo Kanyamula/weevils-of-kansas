@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+pymupdf
+opencv-python-headless
+numpy
+geopandas
+matplotlib
+requests
